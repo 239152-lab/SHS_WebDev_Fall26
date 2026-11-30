@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 2.0
@@ -19,65 +20,10 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
-
-        #banner {
-            border: 5px outset red;
-            background-color: lightblue;
-            text-align: center;
-            padding: 15px;
+        div {
+            border: 1px solid black;
+            padding: 10px;
         }
-
-        div#face {
-            width: 40vw;
-            height: 40vw;
-            max-width: 400px;
-            max-height: 400px;
-            margin: 0 auto;
-            position: relative;
-            background: lightblue;
-            margin-top: 2rem;
-        }
-
-        div#face, div#face * {
-            border-radius: 50%;
-        }
-
-        .eye {
-            width: 25%;
-            height: 25%;
-            background: white;
-            position: absolute;
-            top: 20%;
-        }
-
-        .left.eye {
-            left: 20%;
-        }
-
-        .right.eye {
-            right: 20%;
-        }
-
-        .pupil {
-            background: black;
-            width: 50%;
-            height: 50%;
-            position: relative;
-            left: 25%;
-            transform-origin: bottom;
-        }
-
-        #mouth {
-            position: relative;
-            width: 60%;
-            left: 20%;
-            height: 25%;
-            border: 1vw solid transparent;
-            border-radius: 50%;
-            top: 50%;
-            border-bottom-color: black;
-        }
-
     </style>
 </head>
 
@@ -105,11 +51,18 @@
             <!-- Six Headings -->
 
             <h1>Welcome to My Website</h1>
+
             <h2>My Interests</h2>
+
             <h3>My Favorite Anime</h3>
+
             <h4>Vinland Saga</h4>
+
             <h5>My Favorite Color</h5>
+
             <h6>Blue</h6>
+
+            <!-- Put your Headings ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
 
             <h2>Examples of "Other" HTML elements</h2>
 
@@ -147,32 +100,35 @@
                 </p>
             </section>
 
-        </div>
+            <p>I used to watch <del>boring shows</del> but now I watch anime.</p>
 
-        <!-- Personalized Banner -->
+            <p>Welcome to my <ins>awesome website!</ins></p>
+
+            <p>Water is H<sub>2</sub>O.</p>
+
+            <p>My favorite number is 2<sup>3</sup>.</p>
+
+            <p><small>Thanks for taking the time to visit my page!</small></p>
+
+            <p>My website progress:</p>
+            <progress value="22" max="100"></progress>
+
+            <hr>
+
+            <p>
+                I enjoy watching <abbr title="Japanese Animation">anime</abbr>.
+            </p>
+
+            <!-- Put your 8 examples of other elements ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
+
+        </div>
 
         <div id="banner">
             <h2>Welcome to Tasneem's Website!</h2>
             <p>Anime, reading, music, and everything I enjoy.</p>
         </div>
 
-        <!-- Smiley Face -->
-
         <div id="face">
-
-            <div class="left eye">
-                <div class="pupil">
-                </div>
-            </div>
-
-            <div class="right eye">
-                <div class="pupil">
-                </div>
-            </div>
-
-            <div id="mouth">
-            </div>
-
         </div>
 
     </main>
@@ -180,13 +136,9 @@
     <footer>
 
         <p>
-            <center>
-                Webpage made by
-                <a href="#" target="_blank">Tasneem Mohamed</a>
-            </center>
+            <center>Webpage made by <a href="#" target="_blank">Tasneem Mohamed</a></center>
         </p>
 
     </footer>
 
-</body>
 </html>
