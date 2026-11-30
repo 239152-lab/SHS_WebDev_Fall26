@@ -8,6 +8,9 @@
 -->
 
 <head>
+    <a href="index.html">Home</a>
+<a href="music.html" class="active">Music</a>
+<a href="list.html">My Lists</a>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -56,9 +59,8 @@
         }
     </style>
 </head>
-
 <body>
-
+<link rel="stylesheet" href="CSS/style.css">
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
             <a href="index.html" class="navbar-brand">WebDev</a>
@@ -84,6 +86,7 @@
 
             <thead>
                 <tr>
+                    <tr style="background-color: yellow; color: black;"></tr>
                     <th>Rank</th>
                     <th>Artist</th>
                     <th>Song</th>
@@ -155,3 +158,41 @@
 
 </body>
 </html>
+body {
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+table {
+    font-family: "Marker Felt", "Comic Sans MS", fantasy;
+    color: #003366;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    border-collapse: collapse;
+    border-spacing: 0px;
+}
+
+tr {
+    border: 1px solid #ffffff;
+    text-align: center;
+    background-color: #9FB6CD;
+}
+
+th {
+    text-align: center;
+    color: #ffffff;
+    background-color: #003366;
+}
+
+ol {
+    color: darkblue;
+    font-size: 18px;
+}
+
+ul {
+    color: darkgreen;
+    font-size: 18px;
+}
