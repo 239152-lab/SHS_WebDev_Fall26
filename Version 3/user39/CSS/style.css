@@ -1,6 +1,6 @@
 table {
 	font-family: "Marker Felt", "Comic Sans MS", fantasy;
-	color: #660000;
+	color: #001a66;
 	margin-left: auto;
 	margin-right: auto;
 	text-align: left;
@@ -11,22 +11,22 @@ table {
 tr {
 	border: 1px solid #ffffff;
 	text-align: center;
-	background-color:#cd9f9f; 
+	background-color:#9fb9cd; 
 }
 
 th {
 	text-align: center;
 	color: #ffffff;
-	background-color: #b82020;
+	background-color: #2062b8;
 }
 body {
-  background-image: url("https://static.wikia.nocookie.net/eurobeat/images/2/2a/Ebk3.jpg/revision/latest?cb=20260307190020");
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReMzYqmWDk9BznEtPWJAaxM6agEjBFFPXXUsjLmsDqsQRlCf_XBJTIBw1y&s=10");
   background-size: cover;
   background-repeat: no-repeat;
 }
 ol {
     list-style-type: upper-roman;
-    color: #fcfeff;
+    color: hsl(200, 100%, 50%);
 }
 
 ul {
