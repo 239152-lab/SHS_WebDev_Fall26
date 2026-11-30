@@ -9,7 +9,7 @@
 <head>
 
     <title>Web Dev User 24 - My Favorite Anime Characters</title>
-
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -24,7 +24,7 @@
     <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
     <!-- Custom -->
-    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="CSS/style.css">
 
     <!-- JavaScript -->
     <!-- These are needed to get the responsive menu to work -->
@@ -34,11 +34,15 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-    </style>
+    footer {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    td {
+        color: #FF0000 !important;
+    }
+</style>
 </head>
 
 <body>
@@ -90,12 +94,12 @@
                     <th>Image</th>
                 </tr>
             </thead>
-            <tr>
+           <tr style="--bs-table-bg: yellow;">
                 <td>1</td>
-                <td>Ippo Makunouchi</td>
-                <td>Hajime no Ippo</td>
-                <td><img src="images/ippo.jpg" alt="Ippo Makunouchi" width="150"></td>
-            </tr>
+            <td style="color:lime !important; background-color:blue;">Ippo Makunouchi</td>
+            <td>Hajime no Ippo</td>
+            <td><img src="images/ippo.jpg" alt="Ippo Makunouchi" width="150"></td>
+</tr>
             <tr>
                 <td>2</td>
                 <td>Monkey D. Luffy</td>
