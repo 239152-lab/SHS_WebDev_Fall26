@@ -9,13 +9,13 @@ table {
 }
 
 tr {
-	border: 1px solid #ffffff;
+	border: 1px solid #f32b2b;
 	text-align: center;
-	background-color:#9FB6CD; 
+	background-color:#f55c3d; 
 }
 
 th {
 	text-align: center;
-	color: #ffffff;
-	background-color: #003366;
+	color: #fae901;
+	background-color: #ffa008;
 }
