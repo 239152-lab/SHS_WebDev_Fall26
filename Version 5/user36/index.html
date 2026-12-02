@@ -1,18 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Alexander Krueger
+    Date Completed: 11/17/26
 -->
 
 <head>
-    <title>Bootstrap Examples</title>
+
+    <h1>Welcome to My Website</h1>
+
+
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="HTML, CSS, Bootstrap, Web Development, SHS">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph SEO Tags -->
+    <meta property="og:title" content="SHS WebDev Version 5.0">
+    <meta property="og:description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+    <meta property="og:type" content="website">
+<title>Website title</title>
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -46,11 +60,52 @@
         
         .demo-content.bg-alt {
             background: #abb1b8;
+             .hidden {
+        display: none;
+    }
+
+    a.skip-main {
+        left: -999px;
+        position: absolute;
+        top: auto;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        z-index: -999;
+    }
+
+    a.skip-main:focus,a.skip-main:active {
+        color: #fff;
+        background-color: #000;
+        left: auto;
+        top: auto;
+        width: 30%;
+        height: auto;
+        overflow: auto;
+        margin: 10px 35%;
+        padding: 5px;
+        border-radius: 15px;
+        border: 4px solid red;
+        text-align: center;
+        font-size: 1.2em;
+        z-index: 999;
+    }
         }
     </style>
 
+    
     <body>
-        <!---------------------------------- Begin the nav-bar ----------------------------------->
+
+    <a class="skip-main" tabindex="0" href="#main">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1 class="text-center">Bootstrap Examples</h1>
+    </header>
+
+
+       
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
             <div class="container-fluid">
                 <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
@@ -97,6 +152,9 @@
         </header>
 
         <main>
+    <div id="main" class="hidden" tabindex="-1"></div>
+
+    
             <!---------Three Column Layouts------------------------------------>
             <div class="container mt-3">
                 <!--Row with two equal columns-->

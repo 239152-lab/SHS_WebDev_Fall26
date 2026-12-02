@@ -179,3 +179,32 @@ ul {
     font-family: Arial;
     background-color: lightyellow;
 }
+/* Additional Website Styling */
+
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+tr:hover {
+    background-color: #d8b4fe;
+    color: #000000;
+}
+
+ol {
+    color: white;
+    background-color: #25215c;
+    padding: 25px 45px;
+    border-radius: 12px;
+}
+
+ul {
+    color: white;
+    background-color: #172554;
+    padding: 25px 45px;
+    border-radius: 12px;
+}
+
+li {
+    padding: 8px;
+}
