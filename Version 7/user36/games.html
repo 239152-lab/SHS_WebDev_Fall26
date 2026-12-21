@@ -71,17 +71,171 @@
         <h1 class="text-left my-3">Games</h1>
         <!-- Edit this line for the title of your page -->
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <p>
-            Come and checkout these awesome JavaScript Games!!!!
-        </p>
-        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑-->
+      
+<!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+<h2>Reaction Time Test</h2>
+
+<p>Click Start and wait for the background to change. Then click Stop as quickly as possible!</p>
+
+<script>
+let startTime;
+let timer;
+let started = false;
+
+function startTest() {
+    started = false;
+    document.body.style.background = "white";
+
+    document.getElementById("result").innerHTML = "Wait for the color to change...";
+
+    let delay = Math.random() * 4000 + 2000;
+
+    timer = setTimeout(function() {
+        document.body.style.background = "orange";
+        startTime = new Date();
+        started = true;
+        document.getElementById("result").innerHTML = "CLICK STOP NOW!";
+    }, delay);
+}
+
+function stopTest() {
+    if (started) {
+        let endTime = new Date();
+        let responseTime = (endTime - startTime) / 1000;
+
+        document.body.style.background = "white";
+
+        document.getElementById("result").innerHTML =
+            "Your response time was " + responseTime.toFixed(3) + " seconds!";
+
+        started = false;
+        clearTimeout(timer);
+    } else {
+        clearTimeout(timer);
+        document.getElementById("result").innerHTML =
+            "Too early! Press Start and wait for orange.";
+    }
+}
+</script>
+
+<button class="btn btn-success" onclick="startTest()">Start</button>
+<button class="btn btn-danger" onclick="stopTest()">Stop</button>
+
+<p id="result">Press Start to begin!</p>
+
+<h2>Basketball Number Guessing Game</h2>
+
+<p>Guess the secret number between 1 and 20!</p>
+
+<input type="number" id="guess" placeholder="Enter a number">
+
+<button class="btn btn-primary" onclick="checkNumber()">Guess</button>
+
+<button class="btn btn-secondary" onclick="newGame()">New Game</button>
+
+<p id="guessResult"></p>
+
+<script>
+let secretNumber = Math.floor(Math.random() * 20) + 1;
+let guesses = 0;
+
+function checkNumber() {
+    let guess = Number(document.getElementById("guess").value);
+    let result = document.getElementById("guessResult");
+
+    if (guess < 1 || guess > 20 || !Number.isInteger(guess)) {
+        result.innerHTML = "Enter a whole number between 1 and 20.";
+        return;
+    }
+
+    guesses++;
+
+    if (guess === secretNumber) {
+        result.innerHTML = "You got it! Great shot!";
+    } else if (guess < secretNumber) {
+        result.innerHTML = "Too low! Try again.";
+    } else {
+        result.innerHTML = "Too high! Try again.";
+    }
+
+    if (guesses >= 5 && guess !== secretNumber) {
+        result.innerHTML += " Game over! The number was " + secretNumber;
+    }
+}
+
+function newGame() {
+    secretNumber = Math.floor(Math.random() * 20) + 1;
+    guesses = 0;
+    document.getElementById("guess").value = "";
+    document.getElementById("guessResult").innerHTML = "New game! Guess again.";
+}
+</script>
+```
+
+<h2>Basketball Click Challenge</h2>
+
+<p>Click the button as many times as possible in 10 seconds!</p>
+
+<button class="btn btn-success" onclick="startClickGame()">Start Game</button>
+
+<button class="btn btn-warning" id="clickButton" onclick="addClick()" disabled>
+    Shoot!
+</button>
+
+<p id="clickScore">Shots: 0</p>
+<p id="clickTimer">Time: 10 seconds</p>
+
+<script>
+let shots = 0;
+let seconds = 10;
+let gameTimer;
+
+function startClickGame() {
+    shots = 0;
+    seconds = 10;
+
+    document.getElementById("clickScore").innerHTML = "Shots: 0";
+    document.getElementById("clickTimer").innerHTML = "Time: 10 seconds";
+    document.getElementById("clickButton").disabled = false;
+
+    clearInterval(gameTimer);
+
+    gameTimer = setInterval(function() {
+        seconds--;
+
+        document.getElementById("clickTimer").innerHTML =
+            "Time: " + seconds + " seconds";
+
+        if (seconds <= 0) {
+            clearInterval(gameTimer);
+            document.getElementById("clickButton").disabled = true;
+            document.getElementById("clickTimer").innerHTML = "Time is up!";
+        }
+    }, 1000);
+}
+
+function addClick() {
+    if (seconds > 0) {
+        shots++;
+        document.getElementById("clickScore").innerHTML =
+            "Shots: " + shots;
+    }
+}
+</script>
+
+
+
+
+
+<!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑-->
+
     </main>
 
     <!---------------------------------- Begin the footer ------------------------------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">[Alexander]</a>
         </p>
     </footer>
     <!---------------------------------- End the footer --------------------------------------->
