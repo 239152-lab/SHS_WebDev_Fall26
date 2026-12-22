@@ -1,94 +1,227 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<!--Version 5.0
-    Name:
-    Date Completed:
--->
+
+    
 
 <head>
-    <title>JavaScript</title>
+    <title>JavaScript Examples</title>
+
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="SHS WebDev JavaScript Practice">
 
-    <!-- CSS -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
+
+    <!-- Animate CSS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-    <!-- Custom -->
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="CSS/style.css">
 
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script src="JS/script.js"></script>
+    <!-- External JavaScript -->
+    <script src="JS/SampleJS.js" defer></script>
 
-    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Custom styles for this template -->
-    <style type="text/css">
+    <!-- Custom styles -->
+    <style>
+        .highlighted {
+            color: #ff6b24;
+            font-size: 24px;
+            font-weight: bold;
+        }
 
+        #hiddenText {
+            display: none;
+            color: green;
+            font-weight: bold;
+        }
+
+        #hoverText {
+            cursor: pointer;
+            padding: 10px;
+            background-color: #eeeeee;
+            color: #222222;
+        }
+
+        main .row {
+            padding: 15px;
+            border-bottom: 1px solid #cccccc;
+        }
     </style>
 </head>
 
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
+
+    <!-- NAVIGATION BAR -->
     <div class="menu">
         <nav class="navbar navbar-expand-md p-2 navbar-dark bg-dark">
-            <a href="http://shakonet.isd720.com/WebDev" class="navbar-brand">WebDev</a>
-            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+
+            <a href="http://shakonet.isd720.com/WebDev" class="navbar-brand">
+                WebDev
+            </a>
+
+            <button type="button" class="navbar-toggler"
+                data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="navbarCollapse">
+
                 <div class="navbar-nav">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your Menu ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <a href="index.html" class="nav-item nav-link">Home</a>
                     <a href="#" class="nav-item nav-link">About Me</a>
-                    <a href="#" class="nav-item nav-link disabled" tabindex="-1">Music</a>
-                    <a href="#" class="nav-item nav-link disabled" tabindex="-1">Lists</a>
-                    <a href="games.html" class="nav-item nav-link" tabindex="-1">Games</a>
-                    <a href="bootstrap.html" class="nav-item nav-link" tabindex="-1">Bootstrap</a>
-                    <a href="script.html" class="nav-item nav-link active" tabindex="-1">JavaScript</a>
-                    <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-item nav-link disabled" tabindex="-1">Contact</a>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your Menu ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+                    <a href="#" class="nav-item nav-link disabled">Music</a>
+                    <a href="#" class="nav-item nav-link disabled">Lists</a>
+                    <a href="games.html" class="nav-item nav-link">Games</a>
+                    <a href="bootstrap.html" class="nav-item nav-link">Bootstrap</a>
+                    <a href="script.html" class="nav-item nav-link active">JavaScript</a>
+                    <a href="mailto:sample@gmail.com" class="nav-item nav-link disabled">Contact</a>
                 </div>
+
                 <div class="navbar-nav ms-auto">
                     <a href="#" class="nav-item nav-link disabled">Login</a>
                 </div>
+
             </div>
         </nav>
     </div>
-    <!---------------------------------- End the nav-bar ------------->
 
+    <!-- MAIN CONTENT -->
     <main class="m-3" id="content">
+
         <h1 class="text-left my-3">My JavaScript Examples</h1>
-        <!-- Edit this line for the title of your page -->
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
+
+        <p>Welcome to my interactive JavaScript webpage!</p>
+
+        <!-- FEATURE 1 AND 2 -->
+        <div class="row my-3">
+
+            <div class="col-md-6">
+                <h3>1. Change Text</h3>
+
+                <p id="textChange">My name is User 36</p>
+
+                <button class="btn btn-primary" onclick="changeText()">
+                    Change Text
+                </button>
             </div>
+
+            <div class="col-md-6">
+                <h3>2. Change Text Style</h3>
+
+                <p id="styleText">Click to change my style!</p>
+
+                <button class="btn btn-primary" onclick="changeStyle()">
+                    Change Style
+                </button>
+            </div>
+
         </div>
+
+        <!-- FEATURE 3 AND 4 -->
+        <div class="row my-3">
+
+            <div class="col-md-6">
+                <h3>3. Change Background</h3>
+
+                <button class="btn btn-warning" onclick="changeBackground()">
+                    Change Background
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <h3>4. Alert Message</h3>
+
+                <button class="btn btn-danger" onclick="showAlert()">
+                    Show Alert
+                </button>
+            </div>
+
+        </div>
+
+        <!-- FEATURE 5 AND 6 -->
+        <div class="row my-3">
+
+            <div class="col-md-6">
+                <h3>5. Current Date and Time</h3>
+
+                <p id="dateDisplay">Click the button to see the date.</p>
+
+                <button class="btn btn-success" onclick="showDate()">
+                    Show Date and Time
+                </button>
+            </div>
+
+            <div class="col-md-6">
+                <h3>6. Show and Hide Text</h3>
+
+                <p id="hiddenText">You found the hidden message!</p>
+
+                <button class="btn btn-primary" onclick="toggleText()">
+                    Show / Hide
+                </button>
+            </div>
+
+        </div>
+
+        <!-- FEATURE 7 AND 8 -->
+        <div class="row my-3">
+
+            <div class="col-md-6">
+                <h3>7. Mouse Hover</h3>
+
+                <p id="hoverText"
+                   onmouseover="mouseOver()"
+                   onmouseout="mouseOut()">
+                    Move your mouse over this sentence!
+                </p>
+            </div>
+
+            <div class="col-md-6">
+                <h3>8. Character Counter</h3>
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    class="form-control"
+                    placeholder="Type something..."
+                    oninput="countCharacters()">
+
+                <p id="characterCount">Characters: 0</p>
+            </div>
+
+        </div>
+
+        <!-- EXTRA FEATURE 9 -->
+        <div class="row my-3">
+
+            <div class="col-md-6">
+                <h3>9. Print Webpage</h3>
+
+                <button class="btn btn-secondary" onclick="printPage()">
+                    Print Page
+                </button>
+            </div>
+
+        </div>
+
     </main>
-    <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
-
-    <!---------------------------------- Begin the footer ------------->
+    <!-- FOOTER -->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by
+            <a href="index.html" target="_blank">Alexander Krueger</a>
         </p>
     </footer>
-    <!---------------------------------- End the footer ------------->
-</body>
 
+</body>
 </html>
